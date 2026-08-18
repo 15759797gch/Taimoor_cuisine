@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f5132,#198754,#2e8b57);
+    color:white;
+    padding:40px 20px;
+}
+
+/* Main Container */
+body{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* Headings */
+h1{
+    color:#ffd166;
+    font-size:3rem;
+    margin-bottom:30px;
+    text-align:center;
+    text-shadow:3px 3px 10px rgba(0,0,0,0.3);
+}
+
+h3{
+    color:#ffd166;
+    margin-top:30px;
+    text-align:center;
+}
+
+/* Paragraph Cards */
+p{
+    max-width:900px;
+    width:100%;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(8px);
+    padding:25px;
+    margin:15px 0;
+    border-radius:20px;
+    line-height:1.8;
+    font-size:1.1rem;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    transition:0.4s ease;
+}
+
+p:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.3);
+}
+
+/* Contact Page Styling */
+.contact-info{
+    width:100%;
+    max-width:700px;
+}
+
+.contact-info p{
+    font-size:1.2rem;
+    text-align:center;
+}
+
+/* Decorative Line */
+h1::after{
+    content:"";
+    display:block;
+    width:120px;
+    height:4px;
+    background:#ffd166;
+    margin:10px auto;
+    border-radius:10px;
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+
+    h1{
+        font-size:2.2rem;
+    }
+
+    p{
+        font-size:1rem;
+        padding:20px;
+    }
+}
